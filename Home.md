@@ -1,8 +1,8 @@
 <h1>Privacy Policy of L18</h1>
 
-<p>L18 operates the https://github.com/lgaches/BrowserPrompt website, which provides the SERVICE.</p>
+<p>L18 operates the Browser Prompt App, which provides the SERVICE.</p>
 
-<p>This page is used to inform website visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service, the Browser Prompt website.</p>
+<p>This page is used to inform app users regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service, the Browser Prompt application.</p>
 
 <p>If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
 
